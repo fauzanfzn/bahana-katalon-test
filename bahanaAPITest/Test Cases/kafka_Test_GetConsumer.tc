@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>kafka_Test_GetConsumer</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>480df83e-d769-4a0c-9a4d-ad352fd868d7</testCaseGuid>
+</TestCaseEntity>

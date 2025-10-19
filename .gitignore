@@ -1,0 +1,11 @@
+# Katalon specific 
+.cache
+bin
+Libs
+Reports
+.classpath
+.project
+.settings/
+*.log
+.gradle
+build/
